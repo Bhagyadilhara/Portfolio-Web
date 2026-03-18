@@ -8,7 +8,7 @@ import { MatToolbarModule } from '@angular/material/toolbar';
     imports: [CommonModule, MatToolbarModule],
     template: `
     <mat-toolbar class="footer">
-      <span>&copy; 2024 Bhagya Dilhara. All rights reserved.</span>
+      <span>&copy; {{currentYear}} Bhagya Dilhara. All rights reserved.</span>
       <span class="spacer"></span>
       <span class="version">v1.0.0</span>
     </mat-toolbar>
@@ -25,4 +25,5 @@ import { MatToolbarModule } from '@angular/material/toolbar';
     }
   `]
 })
-export class FooterComponent { }
+export class FooterComponent { currentYear: number = new Date().getFullYear(); // dynamically sets current year
+  }
