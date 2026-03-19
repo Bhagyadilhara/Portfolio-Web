@@ -19,7 +19,7 @@ import { FooterComponent } from '../footer/footer.component';
     styles: [`
     .content-container {
       min-height: calc(100vh - 64px - 64px); /* Rough calc */
-      padding-top: 20px;
+      padding-top: 0;
     }
   `]
 })

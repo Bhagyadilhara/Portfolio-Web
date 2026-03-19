@@ -74,12 +74,57 @@ import { ThemeService } from '../../core/services/theme.service';
       position: sticky;
       top: 0;
       z-index: 1000;
+      display: flex;
+      align-items: center;
+      gap: 8px;
     }
     .spacer {
       flex: 1 1 auto;
     }
+    .desktop-nav {
+      display: flex;
+      gap: 4px;
+    }
     .desktop-nav a {
-      margin-left: 8px;
+      margin-left: 0;
+      padding: 8px 12px;
+      font-size: 0.95rem;
+    }
+    mat-toolbar {
+      min-height: 56px;
+      height: auto;
+    }
+    mat-toolbar span {
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+    button[mat-icon-button] {
+      width: 44px;
+      height: 44px;
+      line-height: 44px;
+    }
+    @media (max-width: 768px) {
+      .desktop-nav {
+        gap: 2px;
+      }
+      .desktop-nav a {
+        padding: 6px 10px;
+        font-size: 0.9rem;
+      }
+      mat-toolbar span {
+        font-size: 1rem;
+      }
+    }
+    @media (max-width: 480px) {
+      .sidenav {
+        width: 200px;
+      }
+      mat-toolbar {
+        min-height: 48px;
+      }
+      mat-toolbar span {
+        font-size: 0.95rem;
+      }
     }
   `]
 })
