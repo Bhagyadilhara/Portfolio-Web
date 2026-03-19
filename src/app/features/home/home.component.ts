@@ -41,11 +41,42 @@ import { ContactComponent } from '../contact/contact.component';
   `,
    styles: [`
     .section {
-      min-height: auto; /* Hero manages its own height */
+      position: relative;
+      min-height: auto;
     }
-    #about, #skills, #experience, #projects, #contact {
-      padding: 60px 0;
-      min-height: 80vh;
+
+    #hero {
+      min-height: 100vh;
+    }
+
+    #about,
+    #skills,
+    #experience,
+    #projects,
+    #contact {
+      padding: 80px 0;
+      min-height: auto;
+      scroll-margin-top: 64px;
+    }
+
+    @media (max-width: 768px) {
+      #about,
+      #skills,
+      #experience,
+      #projects,
+      #contact {
+        padding: 60px 0;
+      }
+    }
+
+    @media (max-width: 480px) {
+      #about,
+      #skills,
+      #experience,
+      #projects,
+      #contact {
+        padding: 40px 0;
+      }
     }
   `]
 })
